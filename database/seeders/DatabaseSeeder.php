@@ -251,5 +251,7 @@ Staff: timeline updates and appointment status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
